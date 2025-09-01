@@ -15,7 +15,7 @@ A simple weather application that allows users to check real-time weather inform
 ## 🛠️ Technologies Used
 - **HTML** – Structure of the app  
 - **CSS** – Styling and layout  
-- **JavaScript ** – API integration and dynamic updates  
+- JavaScript  – API integration and dynamic updates  
 - **OpenWeatherMap API** – Weather data provider  
 
 ---
